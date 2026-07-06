@@ -36,6 +36,23 @@ For public visitors, set a public reference individual XREF in the module settin
 
 The maximum generation search depth can be increased for larger trees, but high values may be slower on very large sites.
 
+## Difference from Vesta Extended Relationships
+
+There is some overlap with the Vesta modules, particularly around relationship information. Vesta Extended Relationships is a much more advanced and comprehensive relationship system, especially if you are already using the Vesta Families and Vesta Facts and Events modules.
+
+The aim of Potts Relationship Context is a bit different. It is intended to be a lightweight module that adds immediate reader-facing context on the individual page, for example “Beryl Patricia Potts is your aunt”, without needing to replace the Families tab, Facts and Events tab, or relationship chart.
+
+The main focus is:
+
+* showing a simple relationship summary near the person’s page heading
+* using the signed-in user, favourite individual, configured public reference person, or tree root as the reference point
+* helping public visitors understand how the person they are viewing relates to the main family
+* optionally adding missing relationship labels to close-relative and associate events
+* linking through to the normal webtrees relationship path chart for users who want the full path
+
+So I would not describe it as a replacement for Vesta. If someone already uses Vesta and likes the way it handles relationship context across tabs, they may not need this module. This one is more for sites that want a simple, visible “how this person relates to me/the family” message directly on the individual page.
+
+
 ## Privacy and data
 
 This module does not include GEDCOM data, user data, logs, generated files or private family-tree content in the public release package. It stores configuration using normal webtrees module preferences.
