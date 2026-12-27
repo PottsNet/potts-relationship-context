@@ -1,0 +1,21 @@
+{
+  "name": "pottsnet/potts-relationship-context",
+  "description": "Display relationship context for individuals in webtrees.",
+  "type": "webtrees-module",
+  "license": "GPL-3.0-or-later",
+  "authors": [
+    {
+      "name": "Jason Potts"
+    }
+  ],
+  "homepage": "https://github.com/PottsNet/potts-relationship-context",
+  "support": {
+    "issues": "https://github.com/PottsNet/potts-relationship-context/issues"
+  },
+  "require": {
+    "php": ">=8.3"
+  },
+  "conflict": {
+    "fisharebest/webtrees": "<2.2 || >=2.3"
+  }
+}
