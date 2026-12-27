@@ -40,7 +40,7 @@ return new class extends AbstractModule implements ModuleCustomInterface, Module
     use ModuleConfigTrait;
     use ModuleGlobalTrait;
 
-    private const VERSION = '0.1.0';
+    private const VERSION = '0.1.1';
 
     private const PREF_SHOW_FACT_LABELS = 'show_fact_relationships';
     private const PREF_SHOW_FACTS_SUMMARY = 'show_facts_summary';
@@ -770,7 +770,7 @@ return new class extends AbstractModule implements ModuleCustomInterface, Module
             return false;
         }
 
-        return !!element.closest('.wt-family-navigator,.family-navigator,[class*="family-navigator"],[class*="relationship"],[class*="sidebar"],aside,nav,header,footer,.dropdown-menu,.wt-page-options,.wt-page-title');
+        return !!element.closest('.potts-life-story,.wt-family-navigator,.family-navigator,[class*="family-navigator"],[class*="relationship"],[class*="sidebar"],aside,nav,header,footer,.dropdown-menu,.wt-page-options,.wt-page-title');
     }
 
     function candidateElements() {

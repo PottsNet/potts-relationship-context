@@ -19,6 +19,10 @@ Potts Relationship Context adds relationship context to webtrees individual page
 - webtrees 2.2.x
 - PHP version supported by your installed webtrees version
 
+## Potts Biography compatibility
+
+Version 0.1.1 retains the overall relationship summary but excludes `.potts-life-story` from fact-level relationship label scanning. Standard Facts and events labels are unchanged.
+
 ## Installation
 
 1. Download the release ZIP from GitHub.
@@ -35,23 +39,6 @@ For signed-in users, the best experience is usually to link each webtrees user a
 For public visitors, set a public reference individual XREF in the module settings, such as `I123`. The selected individual must be visible to signed-out visitors.
 
 The maximum generation search depth can be increased for larger trees, but high values may be slower on very large sites.
-
-## Difference from Vesta Extended Relationships
-
-There is some overlap with the Vesta modules, particularly around relationship information. Vesta Extended Relationships is a much more advanced and comprehensive relationship system, especially if you are already using the Vesta Families and Vesta Facts and Events modules.
-
-The aim of Potts Relationship Context is a bit different. It is intended to be a lightweight module that adds immediate reader-facing context on the individual page, for example “Beryl Patricia Potts is your aunt”, without needing to replace the Families tab, Facts and Events tab, or relationship chart.
-
-The main focus is:
-
-* showing a simple relationship summary near the person’s page heading
-* using the signed-in user, favourite individual, configured public reference person, or tree root as the reference point
-* helping public visitors understand how the person they are viewing relates to the main family
-* optionally adding missing relationship labels to close-relative and associate events
-* linking through to the normal webtrees relationship path chart for users who want the full path
-
-So I would not describe it as a replacement for Vesta. If someone already uses Vesta and likes the way it handles relationship context across tabs, they may not need this module. This one is more for sites that want a simple, visible “how this person relates to me/the family” message directly on the individual page.
-
 
 ## Privacy and data
 

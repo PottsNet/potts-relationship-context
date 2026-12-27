@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1
+
+### Fixed
+
+- Excludes Potts Biography event cards from close-relative and associate fact-label scanning.
+- Prevents relationship badges being injected into Biography's curated narrative cards.
+- Retains the overall relationship summary and standard Facts and events labels.
+
 ## 0.1.0
 
 ### Changed
