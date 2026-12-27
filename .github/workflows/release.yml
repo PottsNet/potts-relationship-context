@@ -66,7 +66,9 @@ jobs:
           cp module.php README.md CHANGELOG.md RELEASE_NOTES.md LICENSE dist/potts_relationship_context/
           printf '%s\n' "$version" > dist/potts_relationship_context/latest-version.txt
           archive="potts_relationship_context-$version.zip"
-          (cd dist && zip -qr "$archive" potts_relationship_context && sha256sum "$archive" > "$archive.sha256")
+          # Fixed timestamps and stripped extra fields make a rebuild byte-identical.
+          find dist/potts_relationship_context -exec touch -t 200001010000 {} +
+          (cd dist && TZ=UTC zip -Xqr "$archive" potts_relationship_context && sha256sum "$archive" > "$archive.sha256")
           python3 - "$version" "$archive" <<'PY'
           import sys, zipfile
           version, archive = sys.argv[1:]
