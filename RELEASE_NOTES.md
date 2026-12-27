@@ -1,21 +1,13 @@
-# Potts Relationship Context 0.1.0
+# Potts Relationship Context 0.1.1
 
-Stable release of Potts Relationship Context 0.1.0.
+Compatibility update for sites using Potts Biography.
 
-This release promotes the tested `0.1.0-beta.35` build to a regular stable release.
+## Fixed
 
-## Changes
+- Fact-level relationship labels are no longer injected inside `.potts-life-story`.
+- The relationship summary near the individual title or tabs continues to work normally.
+- Relationship labels on the standard webtrees Facts and events tab are unchanged.
 
-- Changed the internal version from `0.1.0-beta.35` to `0.1.0`.
-- Added Custom Module Manager update-service support.
-- Added `latest-version.txt`.
-- Added GitHub support URL metadata.
-- Kept the Potts Modern theme detection and automatic teal-and-gold styling.
-- Kept compatibility with other webtrees themes using active Bootstrap theme variables where available.
-- Updated README and release notes from beta wording to stable release wording.
+## Upgrade
 
-## Installation
-
-Upload the `potts_relationship_context` folder to `modules_v4/potts_relationship_context`, replacing any previous beta. Clear the webtrees cache after uploading.
-
-This release is intended as the first regular stable release of Potts Relationship Context for webtrees 2.2.x.
+Upload the `potts_relationship_context` folder to `modules_v4`, replacing version 0.1.0, then clear the webtrees cache. Existing settings are retained.
